@@ -11,7 +11,28 @@
   <style>
     :root{--milk:#F8F5F0;--paper:#FFFCF9;--pink:#D9AEB9;--pink-light:#EAD0D6;--pink-deep:#B98291;--ink:#40383A;--muted:#796E70;--line:#E9DFDA;--white:#fff}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--milk);color:var(--ink);font-family:'Avenir Next',Avenir,'Manrope',sans-serif;line-height:1.65}a{color:inherit}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}.topbar{padding:24px 0;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-family:'Avenir Next',Avenir,'Manrope',sans-serif;font-size:27px;letter-spacing:.13em;text-decoration:none}.nav{display:flex;gap:24px;flex-wrap:wrap}.nav a{text-decoration:none;color:var(--muted);font-size:13px}.nav a:hover{color:var(--pink-deep)}.hero{padding:76px 0 90px;display:block;max-width:900px}.eyebrow{text-transform:uppercase;letter-spacing:.18em;color:var(--pink-deep);font-size:11px;font-weight:700}.hero h1{font:700 clamp(50px,7.2vw,84px)/1.04 'Avenir Next',Avenir,'Manrope',sans-serif;margin:16px 0 18px;letter-spacing:.02em}.hero h2{font-size:17px;font-weight:500;color:var(--muted);margin:0 0 22px}.lead{max-width:570px;color:var(--muted);font-size:16px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;border-radius:999px;text-decoration:none;font-weight:600;font-size:13px;transition:.2s}.btn-primary{background:var(--pink);color:#45383C}.btn-primary:hover{background:var(--pink-deep);color:white;transform:translateY(-2px)}.btn-outline{border:1px solid var(--pink-deep);color:var(--ink)}.btn-outline:hover{background:var(--pink-light)}.hero-art{min-height:330px;border-radius:48% 48% 18px 18px;background:linear-gradient(145deg,#EAD0D6,#D9AEB9 58%,#C895A3);position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}.hero-art:before,.hero-art:after{content:'';position:absolute;border:1px solid rgba(255,255,255,.55);border-radius:50%;width:260px;height:260px}.hero-art:after{width:330px;height:330px}.art-caption{position:absolute;bottom:25px;z-index:2;color:#fff8f4;font-size:11px;letter-spacing:.2em;text-transform:uppercase}.section{padding:76px 0}.section.white{background:var(--paper)}.section-head{max-width:650px;margin-bottom:34px}.section h2{font:700 clamp(30px,3.8vw,42px)/1.18 'Avenir Next',Avenir,'Manrope',sans-serif;margin:10px 0 14px}.section-intro{color:var(--muted);margin:0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:35px}.stat{padding:22px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.5)}.stat strong{display:block;font:700 31px 'Avenir Next',Avenir,'Manrope',sans-serif;color:var(--pink-deep)}.stat span{font-size:13px;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.panel{padding:26px;border:1px solid var(--line);border-radius:18px;background:var(--paper)}.panel h3{font:650 21px 'Avenir Next',Avenir,'Manrope',sans-serif;margin:0 0 12px}.panel p,.panel li{color:var(--muted);font-size:14px}.panel ul{padding-left:19px;margin:10px 0 0}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.chip{padding:7px 11px;background:#F1E4E5;border-radius:999px;font-size:11px;color:#745A62}.pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}.price-card{padding:25px 22px;border-radius:18px;border:1px solid var(--line);background:var(--paper);display:flex;flex-direction:column}.price-card.featured{background:#F4E7E8;border-color:var(--pink)}.tag{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--pink-deep);font-weight:700}.price-card h3{font:650 20px 'Avenir Next',Avenir,'Manrope',sans-serif;margin:10px 0 3px}.price{font:700 31px 'Avenir Next',Avenir,'Manrope',sans-serif;margin:10px 0 0}.price small{font:400 12px 'Avenir Next',Avenir,'Manrope',sans-serif;color:var(--muted)}.duration{font-size:12px;color:var(--muted);margin-bottom:15px}.price-card ul{padding-left:18px;color:var(--muted);font-size:13px;flex:1}.price-card li{margin:8px 0}.price-card .btn{margin-top:16px}.timeline{border-left:1px solid var(--pink);padding-left:24px;margin-left:7px}.timeline-item{position:relative;margin:0 0 22px}.timeline-item:before{content:'';position:absolute;left:-30px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--pink-deep);box-shadow:0 0 0 5px var(--milk)}.timeline-item h3{font-size:15px;margin:0 0 4px}.timeline-item p{margin:0;color:var(--muted);font-size:13px}.contact{background:#EAD0D6;text-align:center;padding:75px 0}.contact h2{font:700 clamp(34px,4.8vw,48px) 'Avenir Next',Avenir,'Manrope',sans-serif;margin:10px 0}.contact p{color:#705A60}.contact-links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:25px}.contact .btn-primary{background:#fffaf7}.contact .btn-outline{border-color:#9F737F}.footer{padding:22px 0;color:var(--muted);font-size:11px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.note{font-size:11px;color:var(--muted);margin-top:14px}
-    @media(max-width:760px){.nav{display:none}.hero{grid-template-columns:1fr;padding:48px 0 65px;gap:30px}.hero-art{min-height:240px;order:-1}.stats,.pricing{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.section{padding:58px 0}.topbar{padding:18px 0}.stat{padding:17px}.wrap{width:min(100% - 32px,1100px)}}
+    @media(max-width:760px){
+      .topbar{padding:12px 0 8px;align-items:flex-start}
+      .nav{display:flex;width:100%;justify-content:flex-start;gap:4px 14px}
+      .nav a{display:flex;align-items:center;min-height:36px;font-size:12px;white-space:nowrap}
+      .hero{padding:48px 0 58px;max-width:100%}
+      .hero h1{font-size:clamp(48px,14vw,64px)}
+      .hero h2{font-size:16px}
+      .lead{font-size:15px;line-height:1.6}
+      .stats,.pricing,.grid{grid-template-columns:1fr}
+      .grid{gap:14px}
+      .section{padding:54px 0}
+      .section-head{margin-bottom:25px}
+      .section h2{font-size:clamp(29px,7.7vw,36px);line-height:1.2;overflow-wrap:break-word}
+      .stat{padding:17px}
+      .panel,.price-card{padding:22px 20px}
+      .contact{padding:58px 0}
+      .contact h2{font-size:clamp(32px,8vw,42px)}
+      .contact-links{gap:10px}
+      .contact-links .btn{min-height:44px}
+      .footer{padding:18px 0}
+      .wrap{width:min(1100px,calc(100% - 32px))}
+    }
   </style>
 </head>
 <body>
@@ -58,7 +79,7 @@
       <div class="wrap">
         <div class="section-head"><div class="eyebrow">Переводческая деятельность</div><h2>Точность и контекст</h2><p class="section-intro">Синхронный и последовательный устный перевод, а также письменный перевод в различных профессиональных областях.</p></div>
         <div class="grid">
-          <article class="panel"><h3>Языковые пары</h3><p>Русский ↔ английский<br>Русский ↔ французский</p></article>
+          <article class="panel"><h3>Языковые пары</h3><p>Русский — английский<br>Русский — французский</p></article>
           <article class="panel"><h3>Тематики</h3><p>Политика, техника, право, медицина, экономика и финансы, наука и художественные тексты.</p></article>
         </div>
       </div>
